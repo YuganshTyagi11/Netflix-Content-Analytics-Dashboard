@@ -1,0 +1,301 @@
+Show ID,Title,Type,Genre,Release Year,Country,Duration,IMDb Rating,Views
+S0001,Show_1,Movie,Drama,2023,Germany,91,5.2,959791
+S0002,Show_2,Movie,Romance,2001,USA,71,5.2,4339227
+S0003,Show_3,Movie,Documentary,2022,South Korea,88,6.5,2433632
+S0004,Show_4,Movie,Action,2022,South Korea,103,5.5,1906182
+S0005,Show_5,TV Show,Comedy,2002,South Korea,2 Seasons,6.0,2985309
+S0006,Show_6,TV Show,Drama,2023,Brazil,2 Seasons,9.4,3275376
+S0007,Show_7,Movie,Kids,2020,Japan,133,5.1,683470
+S0008,Show_8,Movie,Documentary,2009,India,169,5.3,947261
+S0009,Show_9,TV Show,Kids,2014,Japan,3 Seasons,6.0,1857472
+S0010,Show_10,TV Show,Comedy,2019,UK,4 Seasons,4.9,3283102
+S0011,Show_11,TV Show,Documentary,2021,Japan,1 Seasons,5.3,369276
+S0012,Show_12,TV Show,Romance,2008,India,4 Seasons,9.0,4857851
+S0013,Show_13,TV Show,Documentary,2020,Brazil,7 Seasons,8.9,3949128
+S0014,Show_14,Movie,Kids,2004,Canada,155,7.1,2304036
+S0015,Show_15,TV Show,Romance,2011,Canada,3 Seasons,6.8,862603
+S0016,Show_16,Movie,Comedy,2004,UK,161,7.7,632909
+S0017,Show_17,TV Show,Romance,2019,Brazil,5 Seasons,9.3,196309
+S0018,Show_18,Movie,Kids,2020,Japan,74,5.6,1426723
+S0019,Show_19,TV Show,Drama,2023,Germany,3 Seasons,6.8,992638
+S0020,Show_20,TV Show,Documentary,2004,Japan,3 Seasons,7.0,4548929
+S0021,Show_21,Movie,Horror,2015,USA,74,9.1,2679615
+S0022,Show_22,Movie,Drama,2007,India,70,8.0,680596
+S0023,Show_23,Movie,Action,2021,Brazil,130,4.9,4526448
+S0024,Show_24,TV Show,Documentary,2017,Canada,5 Seasons,6.2,3232478
+S0025,Show_25,TV Show,Sci-Fi,2003,Canada,4 Seasons,4.4,276448
+S0026,Show_26,Movie,Documentary,2000,India,150,7.5,2020502
+S0027,Show_27,Movie,Drama,2010,India,125,5.3,4171951
+S0028,Show_28,Movie,Action,2023,Brazil,91,8.3,3514666
+S0029,Show_29,Movie,Comedy,2003,South Korea,105,6.3,4017686
+S0030,Show_30,Movie,Comedy,2001,South Korea,153,5.9,1016615
+S0031,Show_31,Movie,Documentary,2006,Brazil,77,6.3,2436606
+S0032,Show_32,TV Show,Documentary,2002,Brazil,2 Seasons,4.3,4634780
+S0033,Show_33,Movie,Comedy,2007,UK,112,6.7,1893042
+S0034,Show_34,TV Show,Drama,2005,South Korea,1 Seasons,9.4,2324684
+S0035,Show_35,TV Show,Kids,2013,Brazil,3 Seasons,5.0,1926207
+S0036,Show_36,Movie,Drama,2023,Japan,67,4.3,4099591
+S0037,Show_37,Movie,Drama,2016,India,168,5.0,670097
+S0038,Show_38,Movie,Romance,2003,Canada,134,7.3,787726
+S0039,Show_39,TV Show,Horror,2008,Canada,6 Seasons,5.3,3420092
+S0040,Show_40,Movie,Kids,2014,Japan,178,8.1,708535
+S0041,Show_41,Movie,Sci-Fi,2019,India,69,7.0,4343668
+S0042,Show_42,TV Show,Action,2011,India,4 Seasons,6.0,1423276
+S0043,Show_43,TV Show,Kids,2019,USA,5 Seasons,9.1,968946
+S0044,Show_44,Movie,Kids,2003,India,155,7.0,2384622
+S0045,Show_45,TV Show,Documentary,2022,Japan,4 Seasons,7.8,2314457
+S0046,Show_46,TV Show,Kids,2001,India,7 Seasons,8.6,469826
+S0047,Show_47,Movie,Horror,2004,Germany,80,8.1,4727830
+S0048,Show_48,TV Show,Drama,2003,India,3 Seasons,7.0,3197208
+S0049,Show_49,Movie,Romance,2004,USA,99,6.0,434662
+S0050,Show_50,TV Show,Documentary,2021,Canada,2 Seasons,5.9,4796643
+S0051,Show_51,TV Show,Action,2007,UK,3 Seasons,8.8,307923
+S0052,Show_52,Movie,Horror,2013,Canada,94,4.9,1006771
+S0053,Show_53,TV Show,Drama,2015,Canada,4 Seasons,8.5,3961303
+S0054,Show_54,TV Show,Kids,2007,Canada,1 Seasons,7.6,3442574
+S0055,Show_55,TV Show,Kids,2002,Germany,6 Seasons,7.5,3452745
+S0056,Show_56,TV Show,Drama,2003,Germany,3 Seasons,7.2,2326893
+S0057,Show_57,Movie,Comedy,2019,South Korea,104,8.0,2731316
+S0058,Show_58,TV Show,Comedy,2012,Canada,5 Seasons,4.2,3757915
+S0059,Show_59,Movie,Documentary,2011,South Korea,68,9.2,2869918
+S0060,Show_60,TV Show,Comedy,2023,Germany,5 Seasons,7.7,2836220
+S0061,Show_61,TV Show,Kids,2017,UK,4 Seasons,6.3,3280501
+S0062,Show_62,Movie,Kids,2012,USA,98,5.6,3706163
+S0063,Show_63,TV Show,Sci-Fi,2014,Brazil,4 Seasons,6.8,1523474
+S0064,Show_64,Movie,Kids,2016,Japan,71,8.5,2070220
+S0065,Show_65,TV Show,Documentary,2006,UK,1 Seasons,4.3,4085732
+S0066,Show_66,Movie,Sci-Fi,2013,Canada,151,7.8,4247136
+S0067,Show_67,TV Show,Documentary,2004,USA,2 Seasons,8.3,1935772
+S0068,Show_68,Movie,Sci-Fi,2001,Canada,177,8.7,3929079
+S0069,Show_69,Movie,Sci-Fi,2021,Japan,156,8.9,4334386
+S0070,Show_70,TV Show,Sci-Fi,2005,Brazil,8 Seasons,5.4,2173997
+S0071,Show_71,TV Show,Sci-Fi,2020,Canada,5 Seasons,6.4,2496861
+S0072,Show_72,Movie,Kids,2010,Japan,174,7.0,1260765
+S0073,Show_73,Movie,Documentary,2012,UK,150,5.2,3580164
+S0074,Show_74,TV Show,Horror,2017,Brazil,7 Seasons,4.3,3624419
+S0075,Show_75,TV Show,Drama,2018,South Korea,8 Seasons,4.0,3050766
+S0076,Show_76,TV Show,Romance,2013,Canada,8 Seasons,5.2,3756057
+S0077,Show_77,TV Show,Drama,2012,Japan,7 Seasons,8.0,4020752
+S0078,Show_78,Movie,Drama,2012,USA,70,7.5,1238329
+S0079,Show_79,TV Show,Action,2001,Germany,7 Seasons,5.8,3914294
+S0080,Show_80,TV Show,Horror,2012,Germany,7 Seasons,5.4,787079
+S0081,Show_81,TV Show,Drama,2023,USA,6 Seasons,5.2,675612
+S0082,Show_82,Movie,Drama,2007,Canada,167,4.1,1378275
+S0083,Show_83,Movie,Action,2015,India,132,9.2,4000987
+S0084,Show_84,TV Show,Horror,2005,India,3 Seasons,9.3,1006798
+S0085,Show_85,Movie,Kids,2018,South Korea,110,9.2,1763710
+S0086,Show_86,Movie,Documentary,2003,Germany,168,7.8,1115483
+S0087,Show_87,Movie,Horror,2017,South Korea,144,6.0,4344306
+S0088,Show_88,TV Show,Drama,2013,Brazil,2 Seasons,6.4,3138253
+S0089,Show_89,TV Show,Action,2013,UK,5 Seasons,7.4,4614521
+S0090,Show_90,TV Show,Sci-Fi,2013,Germany,6 Seasons,8.7,826981
+S0091,Show_91,TV Show,Sci-Fi,2007,Brazil,7 Seasons,5.9,4246543
+S0092,Show_92,TV Show,Action,2015,Canada,6 Seasons,8.4,2954969
+S0093,Show_93,TV Show,Kids,2017,USA,4 Seasons,4.5,3509366
+S0094,Show_94,TV Show,Documentary,2022,Brazil,8 Seasons,6.5,244646
+S0095,Show_95,Movie,Kids,2007,South Korea,148,5.3,4978441
+S0096,Show_96,TV Show,Sci-Fi,2017,Japan,7 Seasons,9.5,4716993
+S0097,Show_97,TV Show,Horror,2022,Brazil,5 Seasons,5.7,2033893
+S0098,Show_98,Movie,Documentary,2010,India,155,6.9,1653149
+S0099,Show_99,Movie,Documentary,2023,Brazil,95,8.0,4500973
+S0100,Show_100,TV Show,Comedy,2006,Germany,4 Seasons,6.0,2635604
+S0101,Show_101,Movie,Action,2008,USA,66,7.0,1159309
+S0102,Show_102,TV Show,Comedy,2000,Germany,8 Seasons,6.6,2958048
+S0103,Show_103,Movie,Drama,2008,Brazil,74,8.5,3461377
+S0104,Show_104,TV Show,Comedy,2018,USA,3 Seasons,4.8,4821440
+S0105,Show_105,TV Show,Comedy,2007,India,7 Seasons,7.3,1993200
+S0106,Show_106,TV Show,Sci-Fi,2014,Germany,7 Seasons,5.7,605248
+S0107,Show_107,Movie,Documentary,2020,Canada,93,7.6,1417490
+S0108,Show_108,Movie,Action,2017,India,80,4.0,3879098
+S0109,Show_109,TV Show,Kids,2001,Canada,5 Seasons,7.9,3908690
+S0110,Show_110,Movie,Documentary,2008,Canada,114,4.6,1985838
+S0111,Show_111,Movie,Kids,2004,India,67,4.9,2680434
+S0112,Show_112,TV Show,Sci-Fi,2003,Brazil,5 Seasons,7.8,2383766
+S0113,Show_113,TV Show,Sci-Fi,2002,USA,7 Seasons,8.0,2200238
+S0114,Show_114,Movie,Comedy,2007,USA,157,7.7,2360822
+S0115,Show_115,Movie,Action,2015,Brazil,177,5.5,3756468
+S0116,Show_116,TV Show,Comedy,2015,Japan,7 Seasons,5.8,977447
+S0117,Show_117,Movie,Horror,2013,Brazil,96,7.6,3459236
+S0118,Show_118,Movie,Sci-Fi,2002,Japan,92,5.8,3490466
+S0119,Show_119,Movie,Sci-Fi,2013,USA,84,6.9,4281663
+S0120,Show_120,TV Show,Drama,2006,Germany,3 Seasons,9.1,3775184
+S0121,Show_121,TV Show,Comedy,2000,Canada,3 Seasons,5.7,214709
+S0122,Show_122,TV Show,Comedy,2007,India,8 Seasons,9.2,1391603
+S0123,Show_123,TV Show,Kids,2016,Germany,7 Seasons,8.6,4061266
+S0124,Show_124,Movie,Sci-Fi,2017,UK,109,5.0,4363433
+S0125,Show_125,Movie,Comedy,2008,South Korea,103,9.1,4359212
+S0126,Show_126,TV Show,Drama,2009,Germany,8 Seasons,8.8,3845911
+S0127,Show_127,TV Show,Horror,2010,South Korea,8 Seasons,9.1,1682530
+S0128,Show_128,Movie,Romance,2007,South Korea,65,5.7,4067612
+S0129,Show_129,TV Show,Romance,2021,UK,8 Seasons,9.3,1159030
+S0130,Show_130,TV Show,Comedy,2014,India,8 Seasons,4.1,1309263
+S0131,Show_131,TV Show,Action,2002,Brazil,5 Seasons,5.9,3434331
+S0132,Show_132,Movie,Horror,2021,South Korea,100,7.4,4193200
+S0133,Show_133,Movie,Comedy,2007,Germany,89,8.1,3740416
+S0134,Show_134,Movie,Comedy,2014,UK,148,5.6,342827
+S0135,Show_135,Movie,Horror,2001,Germany,105,6.1,1321127
+S0136,Show_136,Movie,Romance,2018,UK,81,5.0,3309014
+S0137,Show_137,Movie,Sci-Fi,2018,UK,89,6.5,2230516
+S0138,Show_138,TV Show,Kids,2021,USA,8 Seasons,9.0,4685197
+S0139,Show_139,Movie,Comedy,2014,Japan,135,5.6,3659361
+S0140,Show_140,TV Show,Sci-Fi,2009,Canada,7 Seasons,8.7,994672
+S0141,Show_141,Movie,Romance,2018,Japan,133,5.6,2576575
+S0142,Show_142,Movie,Romance,2008,USA,132,8.8,511412
+S0143,Show_143,TV Show,Kids,2007,Japan,4 Seasons,7.5,2202409
+S0144,Show_144,Movie,Comedy,2020,USA,99,8.3,379881
+S0145,Show_145,TV Show,Action,2002,Germany,6 Seasons,8.1,1573375
+S0146,Show_146,Movie,Action,2017,Japan,127,6.8,2386125
+S0147,Show_147,Movie,Kids,2015,Germany,155,8.8,1066113
+S0148,Show_148,TV Show,Comedy,2004,Canada,7 Seasons,9.3,4775077
+S0149,Show_149,TV Show,Comedy,2012,USA,5 Seasons,7.0,3915021
+S0150,Show_150,TV Show,Kids,2018,South Korea,6 Seasons,4.6,2061440
+S0151,Show_151,TV Show,Drama,2019,Japan,4 Seasons,7.6,3994558
+S0152,Show_152,TV Show,Romance,2003,UK,1 Seasons,9.2,2653195
+S0153,Show_153,TV Show,Comedy,2003,Canada,3 Seasons,6.1,3212270
+S0154,Show_154,TV Show,Action,2013,India,8 Seasons,7.4,2446630
+S0155,Show_155,Movie,Horror,2006,Brazil,116,9.2,3142431
+S0156,Show_156,Movie,Horror,2017,Japan,67,6.2,1692229
+S0157,Show_157,Movie,Sci-Fi,2002,Canada,142,7.5,279159
+S0158,Show_158,Movie,Horror,2007,UK,160,7.1,675543
+S0159,Show_159,Movie,Documentary,2007,Japan,159,4.8,123786
+S0160,Show_160,TV Show,Action,2004,Germany,3 Seasons,4.6,316259
+S0161,Show_161,Movie,Drama,2011,Canada,135,5.8,1561683
+S0162,Show_162,TV Show,Drama,2004,South Korea,2 Seasons,8.1,4095040
+S0163,Show_163,TV Show,Horror,2016,India,8 Seasons,6.8,463772
+S0164,Show_164,TV Show,Sci-Fi,2020,USA,1 Seasons,9.5,3469009
+S0165,Show_165,TV Show,Comedy,2015,Brazil,2 Seasons,8.9,2802069
+S0166,Show_166,Movie,Comedy,2004,Germany,139,7.5,4699947
+S0167,Show_167,TV Show,Romance,2019,Germany,8 Seasons,6.8,3708773
+S0168,Show_168,Movie,Comedy,2020,Canada,115,6.5,2016743
+S0169,Show_169,TV Show,Horror,2014,South Korea,7 Seasons,8.0,2721845
+S0170,Show_170,TV Show,Horror,2021,Germany,6 Seasons,9.2,4078447
+S0171,Show_171,Movie,Comedy,2002,India,115,4.5,3225988
+S0172,Show_172,Movie,Drama,2018,Japan,145,4.7,3066195
+S0173,Show_173,TV Show,Drama,2009,Germany,6 Seasons,4.6,4356484
+S0174,Show_174,Movie,Action,2021,Brazil,88,8.7,3036969
+S0175,Show_175,TV Show,Comedy,2008,Canada,7 Seasons,8.6,4770271
+S0176,Show_176,Movie,Kids,2000,UK,94,7.9,2691951
+S0177,Show_177,TV Show,Horror,2000,UK,3 Seasons,7.1,3462022
+S0178,Show_178,Movie,Action,2023,USA,71,8.1,1904665
+S0179,Show_179,TV Show,Romance,2014,Japan,3 Seasons,6.0,2821120
+S0180,Show_180,Movie,Drama,2004,UK,156,7.4,784355
+S0181,Show_181,TV Show,Sci-Fi,2021,South Korea,8 Seasons,7.3,3574425
+S0182,Show_182,TV Show,Documentary,2016,India,6 Seasons,6.4,2476043
+S0183,Show_183,TV Show,Kids,2001,Canada,7 Seasons,9.4,559544
+S0184,Show_184,Movie,Documentary,2009,Canada,158,4.8,2243452
+S0185,Show_185,TV Show,Horror,2003,USA,8 Seasons,8.1,1573834
+S0186,Show_186,Movie,Romance,2017,Canada,124,7.1,3070969
+S0187,Show_187,Movie,Romance,2023,USA,115,4.1,753158
+S0188,Show_188,TV Show,Romance,2018,South Korea,7 Seasons,5.6,3497657
+S0189,Show_189,Movie,Horror,2005,Brazil,166,7.8,3135440
+S0190,Show_190,Movie,Romance,2003,Canada,115,7.2,4495316
+S0191,Show_191,Movie,Romance,2009,Japan,88,5.8,1510399
+S0192,Show_192,Movie,Comedy,2016,Canada,175,8.3,3045238
+S0193,Show_193,Movie,Documentary,2003,UK,92,5.1,1382364
+S0194,Show_194,Movie,Action,2020,Brazil,119,8.1,4960930
+S0195,Show_195,TV Show,Horror,2020,Japan,3 Seasons,6.4,4033595
+S0196,Show_196,TV Show,Kids,2008,USA,6 Seasons,6.8,2703889
+S0197,Show_197,TV Show,Sci-Fi,2001,USA,6 Seasons,8.6,743666
+S0198,Show_198,Movie,Romance,2014,USA,117,9.0,4895403
+S0199,Show_199,Movie,Horror,2019,Brazil,124,4.8,619034
+S0200,Show_200,TV Show,Comedy,2010,India,3 Seasons,4.2,3772182
+S0201,Show_201,TV Show,Action,2011,Japan,5 Seasons,6.1,2938429
+S0202,Show_202,Movie,Horror,2002,Japan,72,7.1,3342735
+S0203,Show_203,TV Show,Kids,2023,UK,6 Seasons,4.4,1286387
+S0204,Show_204,TV Show,Kids,2020,South Korea,3 Seasons,7.3,810674
+S0205,Show_205,TV Show,Romance,2020,Japan,3 Seasons,7.7,4515707
+S0206,Show_206,Movie,Romance,2016,Japan,62,6.0,1612154
+S0207,Show_207,Movie,Horror,2015,Canada,88,9.5,1399774
+S0208,Show_208,Movie,Kids,2003,USA,144,5.9,1199319
+S0209,Show_209,TV Show,Action,2005,UK,3 Seasons,8.0,466518
+S0210,Show_210,TV Show,Horror,2021,Canada,8 Seasons,7.4,3865880
+S0211,Show_211,Movie,Documentary,2009,Brazil,175,8.6,3185673
+S0212,Show_212,TV Show,Sci-Fi,2009,South Korea,7 Seasons,9.3,1775185
+S0213,Show_213,Movie,Kids,2001,Brazil,171,6.0,960585
+S0214,Show_214,Movie,Kids,2002,UK,94,6.5,4406314
+S0215,Show_215,Movie,Romance,2002,Canada,164,6.5,3032532
+S0216,Show_216,Movie,Romance,2001,South Korea,124,6.1,3339396
+S0217,Show_217,Movie,Horror,2007,USA,100,9.1,2912619
+S0218,Show_218,Movie,Action,2001,Germany,177,8.6,1264277
+S0219,Show_219,TV Show,Sci-Fi,2019,USA,2 Seasons,4.1,1909043
+S0220,Show_220,Movie,Romance,2003,Germany,90,5.7,500551
+S0221,Show_221,Movie,Romance,2020,Brazil,68,4.6,4292871
+S0222,Show_222,Movie,Documentary,2022,UK,97,6.4,3059635
+S0223,Show_223,Movie,Romance,2005,India,127,9.4,667735
+S0224,Show_224,Movie,Romance,2015,USA,141,6.1,3231487
+S0225,Show_225,TV Show,Drama,2011,India,6 Seasons,5.3,969595
+S0226,Show_226,TV Show,Action,2001,Japan,6 Seasons,8.5,1568754
+S0227,Show_227,TV Show,Sci-Fi,2020,UK,3 Seasons,4.3,3939294
+S0228,Show_228,Movie,Kids,2006,USA,161,5.1,451532
+S0229,Show_229,TV Show,Kids,2016,South Korea,8 Seasons,5.4,1703091
+S0230,Show_230,TV Show,Horror,2001,Japan,5 Seasons,4.7,3187168
+S0231,Show_231,TV Show,Romance,2023,Brazil,7 Seasons,5.9,1667136
+S0232,Show_232,TV Show,Sci-Fi,2011,Germany,2 Seasons,8.0,762087
+S0233,Show_233,TV Show,Action,2017,Germany,6 Seasons,4.6,2850791
+S0234,Show_234,TV Show,Kids,2014,South Korea,3 Seasons,7.8,3048989
+S0235,Show_235,TV Show,Drama,2023,Japan,7 Seasons,5.5,581154
+S0236,Show_236,Movie,Romance,2011,UK,63,4.8,3775660
+S0237,Show_237,Movie,Action,2002,Canada,159,7.5,3137939
+S0238,Show_238,TV Show,Drama,2019,UK,8 Seasons,9.2,3220674
+S0239,Show_239,TV Show,Comedy,2018,UK,6 Seasons,6.2,2437819
+S0240,Show_240,Movie,Comedy,2000,UK,123,6.8,4811652
+S0241,Show_241,Movie,Kids,2008,Brazil,87,9.5,2495592
+S0242,Show_242,TV Show,Documentary,2003,UK,2 Seasons,6.5,3833863
+S0243,Show_243,Movie,Horror,2021,Japan,150,4.4,4648063
+S0244,Show_244,TV Show,Kids,2005,UK,6 Seasons,6.8,1118062
+S0245,Show_245,Movie,Action,2007,Brazil,63,6.0,4900610
+S0246,Show_246,TV Show,Sci-Fi,2017,UK,2 Seasons,4.4,3440007
+S0247,Show_247,TV Show,Romance,2013,India,3 Seasons,9.3,722141
+S0248,Show_248,TV Show,Sci-Fi,2021,Japan,3 Seasons,8.8,4724668
+S0249,Show_249,Movie,Action,2013,USA,166,4.7,1383586
+S0250,Show_250,TV Show,Action,2005,Japan,4 Seasons,5.9,4452830
+S0251,Show_251,TV Show,Comedy,2008,Canada,5 Seasons,4.7,2640276
+S0252,Show_252,Movie,Action,2018,UK,81,7.6,2932158
+S0253,Show_253,Movie,Drama,2002,USA,142,8.2,2320094
+S0254,Show_254,Movie,Romance,2019,USA,123,8.9,4676635
+S0255,Show_255,TV Show,Kids,2015,Canada,7 Seasons,5.6,712142
+S0256,Show_256,Movie,Action,2014,South Korea,121,6.6,2953742
+S0257,Show_257,Movie,Horror,2022,Japan,153,9.4,2997178
+S0258,Show_258,TV Show,Action,2011,India,6 Seasons,5.3,1127788
+S0259,Show_259,TV Show,Sci-Fi,2007,UK,2 Seasons,4.3,3322482
+S0260,Show_260,TV Show,Documentary,2005,Japan,6 Seasons,5.0,1436661
+S0261,Show_261,TV Show,Sci-Fi,2015,Germany,8 Seasons,4.1,3398754
+S0262,Show_262,TV Show,Documentary,2006,Japan,1 Seasons,4.3,4251473
+S0263,Show_263,TV Show,Kids,2017,USA,2 Seasons,6.4,2318559
+S0264,Show_264,TV Show,Romance,2011,USA,7 Seasons,4.3,4812861
+S0265,Show_265,Movie,Horror,2017,Germany,69,6.1,3877846
+S0266,Show_266,TV Show,Comedy,2004,India,7 Seasons,6.1,2944453
+S0267,Show_267,TV Show,Action,2006,South Korea,1 Seasons,4.2,1249544
+S0268,Show_268,TV Show,Sci-Fi,2016,Brazil,3 Seasons,7.3,4424375
+S0269,Show_269,Movie,Horror,2019,Japan,80,6.2,2610159
+S0270,Show_270,TV Show,Sci-Fi,2022,Germany,8 Seasons,8.5,3190009
+S0271,Show_271,TV Show,Comedy,2013,Germany,1 Seasons,7.3,2327430
+S0272,Show_272,Movie,Drama,2018,Brazil,81,6.9,3289267
+S0273,Show_273,Movie,Documentary,2001,India,84,4.1,2731443
+S0274,Show_274,TV Show,Action,2013,Canada,7 Seasons,6.8,4056113
+S0275,Show_275,Movie,Action,2016,Canada,131,5.8,4112866
+S0276,Show_276,TV Show,Horror,2005,Brazil,6 Seasons,7.0,2317630
+S0277,Show_277,TV Show,Documentary,2007,Germany,5 Seasons,5.2,2596571
+S0278,Show_278,TV Show,Documentary,2022,Brazil,6 Seasons,6.6,4801710
+S0279,Show_279,TV Show,Kids,2003,South Korea,7 Seasons,8.5,1328730
+S0280,Show_280,TV Show,Drama,2009,India,6 Seasons,9.1,2251207
+S0281,Show_281,TV Show,Documentary,2006,Germany,5 Seasons,4.8,2107243
+S0282,Show_282,Movie,Drama,2021,Canada,141,5.3,940521
+S0283,Show_283,TV Show,Horror,2022,Brazil,2 Seasons,7.7,1253157
+S0284,Show_284,Movie,Action,2013,Brazil,121,7.6,2509586
+S0285,Show_285,TV Show,Kids,2020,USA,2 Seasons,7.6,2048004
+S0286,Show_286,Movie,Action,2013,UK,179,9.1,3430231
+S0287,Show_287,TV Show,Action,2023,Germany,1 Seasons,4.1,4864409
+S0288,Show_288,Movie,Horror,2009,Brazil,142,7.0,4243237
+S0289,Show_289,Movie,Sci-Fi,2008,Canada,163,4.6,1463100
+S0290,Show_290,TV Show,Kids,2022,UK,1 Seasons,8.1,2574842
+S0291,Show_291,Movie,Action,2019,South Korea,165,6.4,2850848
+S0292,Show_292,Movie,Romance,2021,India,83,9.4,4105175
+S0293,Show_293,TV Show,Documentary,2000,Germany,7 Seasons,5.3,2339710
+S0294,Show_294,TV Show,Kids,2018,USA,5 Seasons,7.6,2082249
+S0295,Show_295,Movie,Comedy,2014,Germany,80,6.2,4315447
+S0296,Show_296,TV Show,Comedy,2020,Germany,6 Seasons,7.4,1938183
+S0297,Show_297,Movie,Sci-Fi,2004,Brazil,155,9.4,3234192
+S0298,Show_298,TV Show,Sci-Fi,2017,Canada,4 Seasons,7.7,786777
+S0299,Show_299,TV Show,Horror,2002,India,1 Seasons,8.6,4340332
+S0300,Show_300,Movie,Action,2005,Japan,169,6.9,1075091
